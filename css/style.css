@@ -1,0 +1,158 @@
+/*CSS BASE*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+body{
+    background-color: #f4f1ee;
+}
+header{
+    background-color: rgb(197, 10, 10);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+footer{
+    background-color: rgb(197, 10, 10);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.logo{
+    height: 80px;
+    margin-left: 10px;
+}
+nav{
+    display: flex;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+ul{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    list-style-type: none;
+}
+li{
+    margin: 10px;
+    background-color: rgb(136, 13, 13);
+    padding: 10px;
+    border-radius: 10px;
+}
+li:hover{
+    transform: scale(1.04);
+    transition: .2s ease-in-out;
+}
+
+/*PÁGINA INICIAL*/
+.cone{
+    width: 98%;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+.cone:hover{
+    transform: scale(1.01);
+    transition: .2s ease-in-out;
+}
+#maisvend, #verdleg{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin: 20px;
+}
+#cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}.card{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 12px;
+    padding-bottom: 80px;
+    border-radius: 20px;
+    margin: 10px;
+    border: 2px solid #ebe4dd;
+    width: 220px;
+}
+.card:hover{
+    transform: scale(1.04);
+    transition: .2s ease-in-out;
+    border: 2px solid rgb(197, 10, 10);
+}
+.preco{
+    display: flex;
+    align-items: end;
+}
+.imgcard{
+    width: 200px;
+    border-radius: 10px;
+}
+
+/*CADASTRO*/
+.form{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #ebe4dd;
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 183px;
+}
+
+#form{
+    display: flex;
+    align-items: center ;
+}
+
+input{
+    border-radius: 10px;
+}
+
+button{
+    color: #fff;
+    background-color: rgb(136, 13, 13);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+button:hover{
+    transform: scale(1.04);
+    transition: .2s ease-in-out;
+}
+
+/*SOBRE*/
+
+.logo2{
+    width: 20%;
+}
+.sobre{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    margin-bottom: 150px;
+}
+
+/*#f4f1ee
+border: 2px solid rgb(197, 10, 10);
+*/
